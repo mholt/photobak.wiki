@@ -45,6 +45,8 @@ As you can see, we've [registered the provider](https://godoc.org/github.com/mho
 Then, you'll just have to:
 
 - Implement the [photobak.Client](https://godoc.org/github.com/mholt/photobak#Client) interface. This is the type that will be used to interact with the cloud provider's API.
-- Implement the [photobak.Collection](https://godoc.org/github.com/mholt/photobak#Collection) and [photobak.Item](https://godoc.org/github.com/mholt/photobak#Item) interfaces. These are mainly used for storage.
+- Implement the [photobak.Collection](https://godoc.org/github.com/mholt/photobak#Collection) and [photobak.Item](https://godoc.org/github.com/mholt/photobak#Item) interfaces. These are mainly used for storage. A collection is like an album, and an item is like a photo or video.
+
+You must ensure that all items can be accessed through a collection, even if the collection is fake. In other words, all photos/videos must belong to a collection in order for Photobak to archive them successfully.
 
 Be sure to test thoroughly that your implementation is working. Have fun!
