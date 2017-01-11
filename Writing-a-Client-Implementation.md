@@ -1,4 +1,4 @@
-By implementing a client to a cloud service, you can enable Photobak to work with that service. Pull requests welcome!
+By implementing a client to a cloud service, you can enable Photobak to work with that service. It's not hard. Pull requests welcome!
 
 Create a new package. Here's a template:
 
@@ -49,4 +49,13 @@ Then, you'll just have to:
 
 You must ensure that all items can be accessed through a collection, even if the collection is fake. In other words, all photos/videos must belong to a collection in order for Photobak to archive them successfully.
 
-Be sure to test thoroughly that your implementation is working. Have fun!
+PLEASE please please read the godoc for what is required of each method you implement. It's not much to ask, but each service might have its own caveats. Document those caveats when you submit a pull request.
+
+Be sure to test thoroughly that your implementation is working.
+
+Have fun!
+
+
+## Note
+
+Although Photobak is designed to work with multimedia (by extracting EXIF data, etc), I don't think it will fail if used with other types of cloud storage. So technically, I think other kinds of cloud storage providers like S3 could be implemented if desired.
